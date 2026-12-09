@@ -157,3 +157,50 @@ h3{font-size:1.08rem;line-height:1.35;color:var(--ink);margin:0;font-weight:600}
   #menu-toggle:checked ~ .menu{display:flex}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* Subpágina do projeto OmniSER */
+.om-hero{background:var(--deep);color:#c5cae0;padding:84px 0 0;--om-line:rgba(255,255,255,.14)}
+.om-hero .role{color:#9cb9f2}
+.om-hero .role a{color:inherit;text-decoration-color:rgba(156,185,242,.45)}
+.om-hero h1{color:#fff;font-size:clamp(3.4rem,9vw,6.6rem);margin-bottom:14px}
+.om-hero .tagline{color:#fff;font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,2.8vw,2.1rem);max-width:none;margin-bottom:18px}
+.om-hero .lead{color:#c5cae0;max-width:60ch;margin-bottom:8px}
+.om-diagram{margin:48px 0 0;padding:0}
+.hub{display:block;width:100%;height:auto}
+.hub-narrow{display:none;max-width:420px;margin:0 auto}
+.hub .pill{fill:#18213b;stroke:rgba(255,255,255,.28);stroke-width:1}
+.hub .pill.alt{fill:#1d2b4f;stroke:rgba(156,185,242,.55)}
+.hub .pt{fill:#e6eaf5;font-family:var(--sans);font-size:15px;text-anchor:middle}
+.hub .cap{fill:#8f97b8;font-family:var(--sans);font-size:13px;text-anchor:middle;letter-spacing:.02em}
+.hub .flow{fill:none;stroke:rgba(156,185,242,.5);stroke-width:1.4;stroke-dasharray:5 7;animation:om-flow 2.6s linear infinite}
+.hub .flow.out{stroke:rgba(255,255,255,.4)}
+.hub .halo{fill:none;stroke:rgba(156,185,242,.25);stroke-width:1}
+.hub .core{fill:#1f3f7a;stroke:#9cb9f2;stroke-width:1.5}
+.hub .core-t{fill:#fff;font-family:var(--serif);font-size:38px;text-anchor:middle}
+.hub .core-t.sm{font-size:30px}
+.hub .core-s{fill:#c4d5f8;font-family:var(--sans);font-size:13px;text-anchor:middle}
+@keyframes om-flow{to{stroke-dashoffset:-24}}
+.om-hero .facts{grid-template-columns:repeat(4,1fr);border-top-color:var(--om-line);margin-top:56px}
+.om-hero .facts dt{color:#fff}
+.om-hero .facts dd{color:#aab2c8}
+.om-hero + .sec{border-top:0}
+.om-flow{list-style:none;counter-reset:f;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.om-flow li{counter-increment:f;border-top:2px solid var(--ink);padding-top:16px;font-size:.95rem;position:relative}
+.om-flow li::before{content:counter(f);display:block;font-family:var(--serif);font-size:2.4rem;line-height:1;color:var(--accent);margin-bottom:12px}
+.om-flow b{display:block;color:var(--ink);font-size:1.08rem;margin-bottom:6px}
+.om-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.om-cards li{background:var(--paper);padding:28px 28px 30px}
+.om-cards .ico{width:30px;height:30px;margin-bottom:16px}
+.om-cards h3{margin-bottom:8px;font-size:1.12rem}
+.om-cards p{margin:0;font-size:.96rem}
+.om .pubs .t a{text-decoration-color:var(--line)}
+@media (max-width:900px){
+  .om-hero{padding-top:48px}
+  .hub-wide{display:none}
+  .hub-narrow{display:block}
+  .om-hero .facts{grid-template-columns:repeat(2,1fr)}
+  .om-flow{grid-template-columns:1fr 1fr;gap:28px 22px}
+  .om-cards{grid-template-columns:1fr}
+}
+@media (max-width:560px){.om-flow{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.hub .flow{animation:none}}
