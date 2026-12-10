@@ -204,3 +204,20 @@ h3{font-size:1.08rem;line-height:1.35;color:var(--ink);margin:0;font-weight:600}
 }
 @media (max-width:560px){.om-flow{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.hub .flow{animation:none}}
+
+/* Equipe do OmniSER */
+.om-group{margin-top:34px}
+.om-group:first-of-type{margin-top:8px}
+.om-group h3{font-size:1.12rem;margin-bottom:14px;display:flex;align-items:baseline;gap:10px}
+.om-group .cnt{font-family:var(--sans,inherit);font-size:.82rem;font-weight:500;color:var(--muted,#6b7280)}
+.om-team{list-style:none;margin:0;padding:0 1px 1px 0;display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+.om-team li{background:var(--paper);border:1px solid var(--line);margin:0 -1px -1px 0;padding:18px 22px;display:flex;gap:16px;align-items:center}
+.om-team .ini{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--deep);color:#fff;font-family:var(--serif);font-size:1.05rem;letter-spacing:.02em}
+.om-team .nm{color:var(--ink);font-weight:600;margin-right:8px}
+.om-team .rl{display:block;font-size:.9rem;margin-top:3px}
+.om-team .pid{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;font-size:.66rem;font-weight:700;text-decoration:none;vertical-align:2px;margin-right:4px;line-height:1}
+.om-team .pid.lattes{background:#1d4f91;color:#fff}
+.om-team .pid.orcid{background:#a6ce39;color:#fff}
+.om-team .pid:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:760px){.om-team{grid-template-columns:1fr}}
+@media (prefers-color-scheme:dark){.om-team .ini{background:#2a3b66}}
